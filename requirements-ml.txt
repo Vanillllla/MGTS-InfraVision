@@ -1,0 +1,9 @@
+# Install the matched CPU or CUDA torch/torchvision wheels first (see MODEL_INTEGRATION.md).
+# These ranges preserve the tested supplier API; pin exact resolved versions for deployment.
+torch>=2.8,<3
+torchvision>=0.23,<1
+numpy>=1.26.4,<2
+opencv-python==4.11.0.86
+ultralytics==8.3.240
+transformers==4.57.1
+safetensors>=0.7,<1

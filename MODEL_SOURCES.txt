@@ -1,0 +1,19 @@
+Веса и источники компонентов
+
+Grounding DINO Tiny
+https://huggingface.co/IDEA-Research/grounding-dino-tiny
+
+SAM 2.1 Tiny, файл sam2.1_t.pt из набора Ultralytics
+https://github.com/facebookresearch/sam2
+https://github.com/ultralytics/assets/releases
+
+MobileNetV3 Large IMAGENET1K_V2
+https://docs.pytorch.org/vision/0.23/models/generated/torchvision.models.mobilenet_v3_large.html
+https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth
+
+DINOv2 Small
+https://huggingface.co/facebook/dinov2-small
+https://github.com/facebookresearch/dinov2
+
+tksh_state.pt и rq_state.pt — головы из эксперимента проекта.
+defect_references.pt — 24 вектора эталонов DINOv2, без файлов фото.

@@ -1,0 +1,398 @@
+{
+  "classifier": {
+    "tksh": {
+      "total": 6,
+      "evaluated": 6,
+      "accuracy": 0.8333333333333334,
+      "balanced_accuracy": 0.75,
+      "macro_f1": 0.7777777777777777,
+      "confusion_matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "rq": {
+      "total": 7,
+      "evaluated": 7,
+      "accuracy": 0.8571428571428571,
+      "balanced_accuracy": 0.9,
+      "macro_f1": 0.8444444444444444,
+      "confusion_matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "detection": {
+    "has_crop": 13,
+    "total": 13
+  },
+  "retrieval_real": {
+    "total": 9,
+    "correct": 4,
+    "wrong": 1,
+    "abstained": 4
+  },
+  "retrieval_degraded": {
+    "total": 100,
+    "correct": 44,
+    "wrong": 11,
+    "abstained": 45
+  },
+  "pipeline": {
+    "total": 13,
+    "correct": 4,
+    "wrong": 1,
+    "abstained": 8
+  },
+  "statuses": {
+    "1": 13
+  },
+  "api": {
+    "preview_predict_calls": 0,
+    "commit_predict_calls": 13,
+    "commit_seconds": 18.95,
+    "csv_labels_removed": true,
+    "sqlite_integrity": true
+  },
+  "cases": [
+    {
+      "case": 1,
+      "kind": "tksh",
+      "expected": "mechanical",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.48603105545043945,
+        "damaged": 0.5139690041542053
+      },
+      "hint": null,
+      "nearest": [
+        {
+          "id": "tksh-02",
+          "defect": "mechanical",
+          "score": 0.8484315872192383
+        },
+        {
+          "id": "tksh-08",
+          "defect": "coating",
+          "score": 0.8336293697357178
+        },
+        {
+          "id": "tksh-05",
+          "defect": "coating",
+          "score": 0.7673925161361694
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "kind": "tksh",
+      "expected": "mechanical",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.4411780536174774,
+        "damaged": 0.5588219165802002
+      },
+      "hint": "coating",
+      "nearest": [
+        {
+          "id": "tksh-06",
+          "defect": "coating",
+          "score": 0.6847158670425415
+        },
+        {
+          "id": "tksh-11",
+          "defect": "coating",
+          "score": 0.6775329113006592
+        },
+        {
+          "id": "tksh-10",
+          "defect": "coating",
+          "score": 0.6724964380264282
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "kind": "tksh",
+      "expected": "coating",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.4457496106624603,
+        "damaged": 0.5542503595352173
+      },
+      "hint": "coating",
+      "nearest": [
+        {
+          "id": "tksh-05",
+          "defect": "coating",
+          "score": 0.8567622900009155
+        },
+        {
+          "id": "tksh-07",
+          "defect": "coating",
+          "score": 0.8452829122543335
+        },
+        {
+          "id": "tksh-08",
+          "defect": "coating",
+          "score": 0.8055278062820435
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "kind": "tksh",
+      "expected": "coating",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.4538145065307617,
+        "damaged": 0.5461854338645935
+      },
+      "hint": "coating",
+      "nearest": [
+        {
+          "id": "tksh-11",
+          "defect": "coating",
+          "score": 0.7706342339515686
+        },
+        {
+          "id": "tksh-06",
+          "defect": "coating",
+          "score": 0.7400870323181152
+        },
+        {
+          "id": "tksh-09",
+          "defect": "coating",
+          "score": 0.7179211378097534
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "kind": "tksh",
+      "expected": "normal",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.4933355152606964,
+        "damaged": 0.506664514541626
+      },
+      "hint": null,
+      "nearest": [
+        {
+          "id": "tksh-08",
+          "defect": "coating",
+          "score": 0.8235726952552795
+        },
+        {
+          "id": "tksh-04",
+          "defect": "mechanical",
+          "score": 0.7839829921722412
+        },
+        {
+          "id": "tksh-02",
+          "defect": "mechanical",
+          "score": 0.774232029914856
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "kind": "tksh",
+      "expected": "normal",
+      "state": "normal",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.5090526342391968,
+        "damaged": 0.4909473657608032
+      },
+      "hint": null,
+      "nearest": []
+    },
+    {
+      "case": 7,
+      "kind": "rq",
+      "expected": "coating",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.4692365229129791,
+        "damaged": 0.5307634472846985
+      },
+      "hint": "coating",
+      "nearest": [
+        {
+          "id": "rq-05",
+          "defect": "coating",
+          "score": 0.43722379207611084
+        },
+        {
+          "id": "rq-01",
+          "defect": "coating",
+          "score": 0.3846608102321625
+        },
+        {
+          "id": "rq-03",
+          "defect": "coating",
+          "score": 0.3789614140987396
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "kind": "rq",
+      "expected": "coating",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.49775391817092896,
+        "damaged": 0.502246081829071
+      },
+      "hint": null,
+      "nearest": [
+        {
+          "id": "rq-01",
+          "defect": "coating",
+          "score": 0.6955742835998535
+        },
+        {
+          "id": "rq-13",
+          "defect": "mechanical",
+          "score": 0.6624867916107178
+        },
+        {
+          "id": "rq-07",
+          "defect": "mechanical",
+          "score": 0.6186870336532593
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "kind": "rq",
+      "expected": "normal",
+      "state": "normal",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.5172537565231323,
+        "damaged": 0.4827462434768677
+      },
+      "hint": null,
+      "nearest": []
+    },
+    {
+      "case": 10,
+      "kind": "rq",
+      "expected": "normal",
+      "state": "normal",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.5228416323661804,
+        "damaged": 0.4771583378314972
+      },
+      "hint": null,
+      "nearest": []
+    },
+    {
+      "case": 11,
+      "kind": "rq",
+      "expected": "mechanical",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.474498987197876,
+        "damaged": 0.5255010724067688
+      },
+      "hint": "mechanical",
+      "nearest": [
+        {
+          "id": "rq-10",
+          "defect": "mechanical",
+          "score": 0.6551917195320129
+        },
+        {
+          "id": "rq-07",
+          "defect": "mechanical",
+          "score": 0.6378315687179565
+        },
+        {
+          "id": "rq-13",
+          "defect": "mechanical",
+          "score": 0.5094969272613525
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "kind": "rq",
+      "expected": "mechanical",
+      "state": "damaged",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.4873235523700714,
+        "damaged": 0.512676477432251
+      },
+      "hint": null,
+      "nearest": [
+        {
+          "id": "rq-07",
+          "defect": "mechanical",
+          "score": 0.6740198135375977
+        },
+        {
+          "id": "rq-01",
+          "defect": "coating",
+          "score": 0.6619605422019958
+        },
+        {
+          "id": "rq-05",
+          "defect": "coating",
+          "score": 0.6422346830368042
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "kind": "rq",
+      "expected": "mechanical",
+      "state": "normal",
+      "status": 1,
+      "detected": true,
+      "probabilities": {
+        "normal": 0.5071467757225037,
+        "damaged": 0.49285322427749634
+      },
+      "hint": null,
+      "nearest": []
+    }
+  ]
+}
