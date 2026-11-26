@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>МГТС — Мониторинг инфраструктуры</title>
+  <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/vendor/leaflet/leaflet.js"></script>
+  <script defer src="/static/map.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="brand-icon"></span><b>МГТС</b><span class="brand-divider"></span><span>Мониторинг инфраструктуры</span></div>
+    <nav id="nav" aria-label="Разделы"></nav>
+    <div class="header-actions">
+      <label class="date-control"><span data-icon="calendar"></span><select id="date" aria-label="Дата обследования"></select></label>
+      <button class="primary" id="upload"><span data-icon="plus"></span>Добавить данные</button>
+    </div>
+  </header>
+  <main id="main"><div class="empty">Загрузка данных…</div></main>
+  <div id="modal-root"></div>
+  <div id="toast" role="status"></div>
+  <footer>Демонстрационный прототип • Исходные данные синтетические <button id="queue-status" class="text" type="button" hidden aria-label="Открыть очередь обработки"></button></footer>
+</body>
+</html>

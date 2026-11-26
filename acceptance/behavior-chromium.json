@@ -1,0 +1,26 @@
+{
+  "engine": "chromium",
+  "version": "151.0.7922.34",
+  "passed": [
+    "dashboard KPI → filtered registry → reset",
+    "marker click, preview and close preserve camera and map nodes",
+    "drag starting on a marker does not click; camera continues after release",
+    "heat and loaded tile move in sync during drag",
+    "wheel zoom anchored at pointer",
+    "small wheel deltas, rapid zoom and cluster drill-down",
+    "markers remain selectable after continuous pan with delayed tiles",
+    "full object card → back restores map zoom and center",
+    "map filters and date update in place",
+    "registry pagination, sort, search, filtered CSV, stable selected row, photo and history",
+    "save engineer review and center object on map",
+    "unavailable basemap falls back to geographic grid",
+    "upload form, template, removal, validation error, preview, commit, Escape",
+    "ZIP and XLSX dropped onto the form; warnings remain compatible with commit"
+  ],
+  "marker_tile_drift_px": 0.0,
+  "inertia_px": 61.85,
+  "heat_tile_drift_px": 0.0,
+  "anchor_error_px": 0.48,
+  "pending_tiles": 9,
+  "page_errors": []
+}

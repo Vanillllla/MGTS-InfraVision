@@ -1,0 +1,29 @@
+test_01_snapshot (test_app.API.test_01_snapshot) ... ok
+test_02_history_and_media (test_app.API.test_02_history_and_media) ... ok
+test_03_review (test_app.API.test_03_review) ... ok
+test_04_import (test_app.API.test_04_import) ... ok
+test_05_zip_traversal (test_app.API.test_05_zip_traversal) ... ok
+test_mapping_and_unknown (test_cabinet_integration.AdapterTests.test_mapping_and_unknown) ... ok
+test_no_implicit_mock (test_cabinet_integration.AdapterTests.test_no_implicit_mock) ... ok
+test_weight_missing_and_manifest_mismatch (test_cabinet_integration.AdapterTests.test_weight_missing_and_manifest_mismatch) ... ok
+test_api_type_hint_and_unknown (test_cabinet_integration.EndToEnd.test_api_type_hint_and_unknown) ... ok
+test_supplier_csv (test_cabinet_integration.EndToEnd.test_supplier_csv) ... ok
+test_ack_batch_and_analytics (test_ingestion.QueueTests.test_ack_batch_and_analytics) ... ok
+test_auth_validation_and_no_gps (test_ingestion.QueueTests.test_auth_validation_and_no_gps) ... ok
+test_email (test_ingestion.QueueTests.test_email) ... ok
+test_failed_and_recovery (test_ingestion.QueueTests.test_failed_and_recovery) ... Ingestion failure d5da6938-fb7c-4281-863f-aa8394d265fe: RuntimeError
+ok
+test_idempotency_conflict_and_concurrency (test_ingestion.QueueTests.test_idempotency_conflict_and_concurrency) ... ok
+test_lifespan_automatic (test_ingestion.QueueTests.test_lifespan_automatic) ... ok
+test_queue_capacity_and_web_auth (test_ingestion.QueueTests.test_queue_capacity_and_web_auth) ... ok
+test_zip_same_queue (test_ingestion.QueueTests.test_zip_same_queue) ... ok
+test_abstract_and_mock (test_pipeline.PipelineTests.test_abstract_and_mock) ... ok
+test_failed_inference_no_writes (test_pipeline.PipelineTests.test_failed_inference_no_writes) ... ok
+test_invalid_input_no_calls (test_pipeline.PipelineTests.test_invalid_input_no_calls) ... ok
+test_preview_and_real_pipeline (test_pipeline.PipelineTests.test_preview_and_real_pipeline) ... ok
+test_unlabeled_mock_import (test_pipeline.PipelineTests.test_unlabeled_mock_import) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.871s
+
+OK

@@ -1,0 +1,15 @@
+test_01_snapshot (test_app.API.test_01_snapshot) ... ok
+test_02_history_and_media (test_app.API.test_02_history_and_media) ... ok
+test_03_review (test_app.API.test_03_review) ... ok
+test_04_import (test_app.API.test_04_import) ... ok
+test_05_zip_traversal (test_app.API.test_05_zip_traversal) ... ok
+test_abstract_and_mock (test_pipeline.PipelineTests.test_abstract_and_mock) ... ok
+test_failed_inference_no_writes (test_pipeline.PipelineTests.test_failed_inference_no_writes) ... ok
+test_invalid_input_no_calls (test_pipeline.PipelineTests.test_invalid_input_no_calls) ... ok
+test_preview_and_real_pipeline (test_pipeline.PipelineTests.test_preview_and_real_pipeline) ... ok
+test_unlabeled_mock_import (test_pipeline.PipelineTests.test_unlabeled_mock_import) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.236s
+
+OK

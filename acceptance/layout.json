@@ -1,0 +1,914 @@
+[
+  {
+    "engine": "chromium",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1,
+    "actual": {
+      "width": 1366,
+      "height": 768,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.7922.34 Safari/537.36",
+      "dpr": 1
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1351
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1351
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1351
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1351
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1351
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1351
+        }
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1.25,
+    "actual": {
+      "width": 1093,
+      "height": 614,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/6.140.0 Chrome/140.0.0.0 Safari/537.36",
+      "dpr": 1.25
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1081
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1081
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1081
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1081
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1081
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1081
+        }
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1,
+    "actual": {
+      "width": 1920,
+      "height": 1080,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.7922.34 Safari/537.36",
+      "dpr": 1
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1905
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1905
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1905
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1905
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1905
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1905
+        }
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1.25,
+    "actual": {
+      "width": 1536,
+      "height": 864,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/6.140.0 Chrome/140.0.0.0 Safari/537.36",
+      "dpr": 1.25
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1524
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1524
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1524
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1524
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1524
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1524
+        }
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1,
+    "actual": {
+      "width": 2560,
+      "height": 1440,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.7922.34 Safari/537.36",
+      "dpr": 1
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2545
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2545
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2545
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2545
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2545
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2545
+        }
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1.25,
+    "actual": {
+      "width": 2048,
+      "height": 1152,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/6.140.0 Chrome/140.0.0.0 Safari/537.36",
+      "dpr": 1.25
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2036
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2036
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2036
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2036
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2036
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2036
+        }
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1,
+    "actual": {
+      "width": 1366,
+      "height": 768,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "dpr": 1
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1366
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1366
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1366
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1366
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1366
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1366,
+            768
+          ],
+          "documentWidth": 1366
+        }
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1.25,
+    "actual": {
+      "width": 1093,
+      "height": 614,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "dpr": 1.25
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1093
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1093
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1093
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1093
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1093
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1093,
+            614
+          ],
+          "documentWidth": 1093
+        }
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1,
+    "actual": {
+      "width": 1920,
+      "height": 1080,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "dpr": 1
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1920
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1920
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1920
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1920
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1920
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1920,
+            1080
+          ],
+          "documentWidth": 1920
+        }
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1.25,
+    "actual": {
+      "width": 1536,
+      "height": 864,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "dpr": 1.25
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1536
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1536
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1536
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1536
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1536
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            1536,
+            864
+          ],
+          "documentWidth": 1536
+        }
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1,
+    "actual": {
+      "width": 2560,
+      "height": 1440,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "dpr": 1
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2560
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2560
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2560
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2560
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2560
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            2560,
+            1440
+          ],
+          "documentWidth": 2560
+        }
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1.25,
+    "actual": {
+      "width": 2048,
+      "height": 1152,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "dpr": 1.25
+    },
+    "screens": [
+      {
+        "dashboard": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2048
+        }
+      },
+      {
+        "map": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2048
+        }
+      },
+      {
+        "preview": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2048
+        }
+      },
+      {
+        "registry": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2048
+        }
+      },
+      {
+        "analytics": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2048
+        }
+      },
+      {
+        "upload": {
+          "issues": [],
+          "css": [
+            2048,
+            1152
+          ],
+          "documentWidth": 2048
+        }
+      }
+    ]
+  }
+]
